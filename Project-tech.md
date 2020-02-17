@@ -1,9 +1,20 @@
 # Week 2
-Job stories
-Research
-Mood board
+## Job stories
+## Benchmark 
+**Happn **
+Iedere keer dat je een andere happner in het dagelijks leven tegenkomt, verschijnt zijn of haar profiel op je Timeline. De app stelt je in staat om mensen terug te vinden die je binnen een straal van enkele kilometers bent tegengekomen, of je ze nu wel of niet hebt gezien.
+Als je iemand tegenkomt die je leuk vindt:
+1. kun je deze persoon onzichtbaar Liken (❤️ knop), je Like blijft geheim... tenzij het wederzijds is!
+2. kun je ook een Hello sturen (⭐️ knop) om meer op te vallen: de persoon die je leuk vindt, ontvangt dan een melding.
+3. Vinden jullie elkaar beiden leuk dan heb je een Crush en kun je een gesprek beginnen.
+Ga voor meer informatie naar onze veelgestelde vragen in de app («Hulp nodig?» > «Veelgestelde vragen»).
+**Tinder**
+liken
+ Tinder is makkelijk, swipe naar rechts als je iemand leuk vindt of naar links als je iemand wilt overslaan. Als iemand jou ook leuk vindt, zijn jullie een match! 
+Dan is er nog een "Super Like". Als je een profiel bekijkt, kun je naar boven swipen of op de blauwe ster tikken om deze persoon te laten weten dat zijn of haar profiel je interesse heeft gewekt. De persoon aan wie je een Super Like hebt gegeven, ziet het volgende: op het moment dat hij of zij moet beslissen om rechts te swipen, verschijnt jouw profiel met een blauwe rand en een ster, om aan te geven dat je hem of haar een Super Like hebt gegeven. En als hij of zij rechts swipet op je Super Like, zijn jullie direct een match!
+## Mood board
 ![Moodboard](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Moodboard.png)
-Styleguide
+## Styleguide
 
 ![styleguide](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Styleguide.png)
 # Week 3
