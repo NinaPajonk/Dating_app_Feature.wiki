@@ -1,6 +1,26 @@
 # Welcome to the Dating_app_Feature wiki!
 
 ## [Back end](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Back-end-Week)
+### Week 2
+- Homework
+- Class notes
+### Week 3
+### Week 4
+### Week 5
 ## [Front end](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Front-end-Week)
+### Week 2
+- Article 1
+- Article 2
+- Exercise
+### Week 3
+### Week 4
+### Week 5
 ## [Project Tech](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech)
-
+### Week 2
+- Jobstories
+- Benchmark Research
+- Moodboard
+- Styleguide
+### Week 3
+### Week 4
+### Week 5
