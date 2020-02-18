@@ -1,5 +1,14 @@
 # Week 2
+
 ## Job stories
+### Inloggen:
+Wanneer ik aan een dating app begin, wil ik mijn account zo persoonlijk mogelijk kunnen maken, zodat andere mensen al een beeld van mij kunnen krijgen.
+### Bladeren:
+Wanneer ik mijn dating app open, wil ik makkelijk kunnen bladeren, zodat ik uiteindelijk iemand kan liken die ik leuk vind. 
+### Liken:
+Wanneer ik personen heb geliked, wil ik deze kunnen terug vinden in een overzichtelijke lijst, zodat ik makkelijk een gesprek kan beginnen.
+
+
 ## Benchmark 
 ### Happn 
 Iedere keer dat je een andere happner in het dagelijks leven tegenkomt, verschijnt zijn of haar profiel op je Timeline. De app stelt je in staat om mensen terug te vinden die je binnen een straal van enkele kilometers bent tegengekomen, of je ze nu wel of niet hebt gezien.
@@ -27,3 +36,5 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 
 ![styleguide](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Styleguide.png)
 # Week 3
+## Site map
+## Wire flow
