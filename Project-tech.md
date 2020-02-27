@@ -39,3 +39,17 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 ## Site map
 ![Site map](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/sitemap.png)
 ## Wire flow
+
+## Code principles research
+### HTML
+1. dscdcds
+2. sddew
+3. dsfedew
+### CSS
+1. hjshdbs
+2. hjwhsaqwjswq
+3. hjsahasdsh
+### JavaScript
+1. hjdhjdwjgbhwj
+2. hjdjhdbddgehq
+3. gkdhghgdhgdh
