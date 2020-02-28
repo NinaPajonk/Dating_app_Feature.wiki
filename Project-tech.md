@@ -42,9 +42,10 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 
 ## Code principles research
 ### HTML
-1. dscdcds
-2. sddew
-3. dsfedew
+1. Nest Your Tags Properly
+2. Eliminate Unnecessary Divs
+3. Validate
+
 ### CSS
 1. hjshdbs
 2. hjwhsaqwjswq
