@@ -47,10 +47,13 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 3. Validate
 
 ### CSS
-1. hjshdbs
-2. hjwhsaqwjswq
+1. Commentaar
+2. Mobile first
 3. hjsahasdsh
 ### JavaScript
-1. hjdhjdwjgbhwj
-2. hjdjhdbddgehq
+1. Mappen structuur
+2. 
 3. gkdhghgdhgdh
+
+## Linters Research
+Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool. A lint tool is a basic static code analyzer. Linting is important to reduce errors and improve the overall quality of your code. Using lint tools can help you accelerate development and reduce costs by finding errors earlier. Some of the useful linters are JSLint, CSSLint, JSHint, Pylint
