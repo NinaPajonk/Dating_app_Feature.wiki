@@ -42,18 +42,24 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 
 ## Code principles research
 ### HTML
-1. Nest Your Tags Properly
-2. Eliminate Unnecessary Divs
+1. Nest je tags juist.
+2. Gebruik geen onnodige div's.
 3. Validate
 
 ### CSS
 1. Commentaar
 2. Mobile first
-3. hjsahasdsh
+3. Begin je pagina met * {
+    padding: 0px;
+    margin: 0px;
+}
+
 ### JavaScript
 1. Mappen structuur
-2. 
-3. gkdhghgdhgdh
+2. Gebruik commentaar om je code overzichtelijk te houden met //
+3. Gebruik camelCase.
 
 ## Linters Research
 Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool. A lint tool is a basic static code analyzer. Linting is important to reduce errors and improve the overall quality of your code. Using lint tools can help you accelerate development and reduce costs by finding errors earlier. Some of the useful linters are JSLint, CSSLint, JSHint, Pylint
+
+## 
