@@ -35,6 +35,9 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 ## Styleguide
 
 ![styleguide](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Styleguide.png)
+
+## Commandline
+
 # Week 3
 ## Site map
 ![Site map](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/sitemap.png)
@@ -62,4 +65,19 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 ## Linters Research
 Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool. A lint tool is a basic static code analyzer. Linting is important to reduce errors and improve the overall quality of your code. Using lint tools can help you accelerate development and reduce costs by finding errors earlier. Some of the useful linters are JSLint, CSSLint, JSHint, Pylint
 
-## 
+#Week 4
+## Requirements List
+- De gebruiker wil
+- De gebruiker wil
+- De gebruiker wil
+- De gebruiker wil
+- De gebruiker wil
+## Extensions
+
+#Week 5
+## Github flow
+### branch-based
+### pull-request
+### Merging
+### Forking
+## Conflicts
