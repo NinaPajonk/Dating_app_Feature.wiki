@@ -17,7 +17,7 @@ Als je iemand tegenkomt die je leuk vindt:
 2. kun je ook een Hello sturen (⭐️ knop) om meer op te vallen: de persoon die je leuk vindt, ontvangt dan een melding.
 3. Vinden jullie elkaar beiden leuk dan heb je een Crush en kun je een gesprek beginnen.
 Ga voor meer informatie naar onze veelgestelde vragen in de app.
-![Happn Like](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/IMG_0696.PNG)
+![Happn Like](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/.IMG_0696.PNG.icloud)
 ### Tinder
 liken
  Tinder is makkelijk, swipe naar rechts als je iemand leuk vindt of naar links als je iemand wilt overslaan. Als iemand jou ook leuk vindt, zijn jullie een match! 
