@@ -11,15 +11,15 @@
 ### Week 2
 - Article 1
 - Article 2
-- Exercise
 ### Week 3
+
 ### Week 4
 ### Week 5
 ## [Project Tech](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech)
 ### Week 2
 - Jobstories
 - Benchmark Research
-- Moodboard
+- Moodboard[Moodboard](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#mood-board)
 - Styleguide
 ### Week 3
 ### Week 4
