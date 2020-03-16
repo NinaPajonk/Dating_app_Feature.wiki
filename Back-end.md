@@ -49,6 +49,23 @@ Om dit werkend te maken, heb ik een object aangemaakt die const = data heet.
 De source die ik hiervoor heb gebruikt: https://expressjs.com/en/guide/using-template-engines.html
 
 # Week 3
+## .gitignore
+Vertelt Git welke bestanden genegeerd kunnen worden. Dit kunnen bijvoorbeeld wachtwoorden zijn etc. 
+Hierin komt te staan: 
+* DS_store
+* DS.store
+* /node_modules
+
+## Nodemon 
+Door ** Nodemon** te installeren, hoef je niet meer handmatig de server opnieuw te starten en gaat het automatisch.
+Deze installeer je niet in de dependencies maar de ** "devDependencies"**.
+NPM i nodemon --dev 
+--dev noem je een **flex**, opties die je meegeeft aan de commando. 
+
+Om dit te laten werken moet je in de package.json nog je "script" aanpassen. 
+{ "dev" : "nodemon server.js" }
+Nu kan je in de terminal : nam run dev.
+
 ## Input
 Bodyparser
 Multer
@@ -58,8 +75,7 @@ Je hebt **SQL** en **NoSQL**. De grootste verschillen hier tussen zijn dat bij S
 MongoDB valt onder NoSQL. Het is een opensource en zelfde taal als Javascript. 
 Wanneer je NPM install mongodb hebt gedaan in het belangrijk om een **dotfile** te maken. Dit is een privé mapje. (.env) en moet in jet git ignore.
 
-
-## Storage
+**MongoDB Compass** is een visuele interface voor je Database. 
 
 ## Session
 NPM install express-session
