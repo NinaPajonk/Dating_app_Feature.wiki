@@ -1,4 +1,23 @@
 # Week 1
+
+## Command lines
+- Git status
+- Git add . 
+Of
+- Git add naam iets
+- Git status ( om te checken of het ready is )
+- Git commit  -m “ message”
+
+- Git push
+
+- Ls (om te kijken wat in het mapje zit )
+- Cd ( switchen van map)
+- Cd ../ (om terug te gaan)
+- Mkdir naamMapje (om een nieuwe map te maken)
+- Ls 
+- Cd naamMapje/
+- Touch index.html (nu staat er een index.html in het mapje)
+
 ## Aantekeningen les
 - **NODE** zorgt ervoor dat je Javascript kan gebruiken zonder browser. De reden om met NODE te werken is dat het dezelfde taal is als Javascript.
 - NODE.js is open source. (server-side scripting)
@@ -67,8 +86,10 @@ Om dit te laten werken moet je in de package.json nog je "script" aanpassen.
 Nu kan je in de terminal : nam run dev.
 
 ## Input
-Bodyparser
-Multer
+**Bodyparser**
+
+**Multer** is een package die je kan installeren via NPM. Multer is een node.js-middleware die handig te gebruiken is bij het uploaden van bestanden. Na installatie neem je hem op in je server door te een const aan te maken met: const multer  = require('multer').
+
 # Week 4
 ## Connect
 Je hebt **SQL** en **NoSQL**. De grootste verschillen hier tussen zijn dat bij SQL je werkt met tabellen en hierin relatie gaan aangeven. Elke row heeft een ID. Bij NoSQL zijn er geen tabellen en non-relation. Het is een json achtige structuur en ze kunnen goed omgaan met Big data.
