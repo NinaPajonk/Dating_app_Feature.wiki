@@ -54,8 +54,11 @@ Bodyparser
 Multer
 # Week 4
 ## Connect
-MongoDB Atlas / Compass
-Je hebt **SQL** en **NoSQL**. De grootste verschillen hier tussen zijn
+Je hebt **SQL** en **NoSQL**. De grootste verschillen hier tussen zijn dat bij SQL je werkt met tabellen en hierin relatie gaan aangeven. Elke row heeft een ID. Bij NoSQL zijn er geen tabellen en non-relation. Het is een json achtige structuur en ze kunnen goed omgaan met Big data.
+MongoDB valt onder NoSQL. Het is een opensource en zelfde taal als Javascript. 
+Wanneer je NPM install mongodb hebt gedaan in het belangrijk om een **dotfile** te maken. Dit is een privé mapje. (.env) en moet in jet git ignore.
+
+
 ## Storage
 
 ## Session
