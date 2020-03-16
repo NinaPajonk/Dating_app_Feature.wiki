@@ -42,7 +42,7 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 ## Site map
 ![Site map](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/sitemap.png)
 ## Wire frame
-![mobile wireframe](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Mobile_Wireframe-1.pdf)
+![Mobile Wireframe](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Mobile_Wireframe-1.pdf)
 
 ## Code principles research
 ### HTML
