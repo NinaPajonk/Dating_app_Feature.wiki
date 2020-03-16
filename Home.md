@@ -25,7 +25,7 @@
 - [Sitemap](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#site-map)
 - [Wireframes](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#site-map)
 - [Code principles research](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#code-principles-research)
+### Week 4
 - [Linters Research](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#linters-research)
 - [Requirements list](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#requirements-list)
-### Week 4
 ### Week 5
