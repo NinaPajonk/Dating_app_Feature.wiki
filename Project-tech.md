@@ -41,7 +41,8 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 # Week 3
 ## Site map
 ![Site map](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/sitemap.png)
-## Wire flow
+## Wire frame
+![Mobile Wire frame](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Mobile_Wireframe-1.pdf)
 
 ## Code principles research
 ### HTML
