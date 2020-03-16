@@ -22,7 +22,7 @@
 - [Moodboard](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#mood-board)
 - [Styleguide](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#styleguide)
 ### Week 3
--[Sitemap](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#site-map)
+- [Sitemap](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#site-map)
 - [Wireframes](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#site-map)
 - [Code principles research](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#code-principles-research)
 ### Week 4
