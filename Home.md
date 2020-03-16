@@ -29,3 +29,4 @@
 - [Linters Research](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#linters-research)
 - [Requirements list](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#requirements-list)
 ### Week 5
+-[Github flow](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#github-flow)
