@@ -17,10 +17,10 @@
 ### Week 5
 ## [Project Tech](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech)
 ### Week 2
-- Jobstories
-- Benchmark Research
-- Moodboard[Moodboard](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#mood-board)
-- Styleguide[Styleguide](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#styleguide)
+- [Jobstories](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#job-stories)
+- [Benchmark](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#benchmark)
+- [Moodboard](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#mood-board)
+- [Styleguide](https://github.com/NinaPajonk/Dating_app_Feature/wiki/Project-tech#styleguide)
 ### Week 3
 ### Week 4
 ### Week 5
