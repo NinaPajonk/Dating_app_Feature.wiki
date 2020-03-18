@@ -2,6 +2,7 @@
 
 ## Job stories
 "So een job story defines the job to be done, by focusing on context, causality and motivation.
+![Job story](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/IMG_0088.jpg)
 ### Inloggen:
 Wanneer ik aan een dating app begin, wil ik mijn account zo persoonlijk mogelijk kunnen maken, zodat andere mensen al een beeld van mij kunnen krijgen.
 ### Bladeren:
