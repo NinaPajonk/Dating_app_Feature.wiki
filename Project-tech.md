@@ -1,6 +1,7 @@
 # Week 2
 
 ## Job stories
+"So een job story defines the job to be done, by focusing on context, causality and motivation.
 ### Inloggen:
 Wanneer ik aan een dating app begin, wil ik mijn account zo persoonlijk mogelijk kunnen maken, zodat andere mensen al een beeld van mij kunnen krijgen.
 ### Bladeren:
@@ -91,7 +92,10 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 3. Gebruik camelCase.
 
 ## Linters Research
-Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool. A lint tool is a basic static code analyzer. Linting is important to reduce errors and improve the overall quality of your code. Using lint tools can help you accelerate development and reduce costs by finding errors earlier. Some of the useful linters are JSLint, CSSLint, JSHint, Pylint
+Een linter is een programma wat op de achtergrond werkt, die kijkt of je je aan de regels houdt en anders een error aangeeft. Veel gebruikte linters zijn: JSLint, CSSLint, JSHint, Pylint. Een linter is geschikt voor talen zoals: JavaScript, CSS, HTML, Python, enz. Een linter is ook handig te gebruiken als je in teamverband werkt. Je kan de linter namelijk ook instellen dat hij kijkt je ' of " gebruikt. Zodat de gehele code waar je met je team aan werkt, wel hetzelfde eruit ziet. De linter die ik heb geïnstalleerd is eslint-config-wesbos. Ik heb deze geïnstalleerd omdat we deze in de les gezamenlijk gingen installeren. via de github link: [Github Eslint-Config-Wesbos](https://github.com/wesbos/eslint-config-wesbos), stond in de readme.md het stappenplan. Door deze stappen echt één voor één te volgen, lukte het installeren. Dit was voor het eerst dat ik iets installeerde in de devDependencies i.p.v de dependencies. Door deze regel code komt hij bij devDependencies te staan: ![Devdependencies](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Schermafbeelding%202020-03-18%20om%2022.06.50.png)
+Om de linter te laten werken, moet je wat aan de script toevoegen in je package.json (waar al je geïnstalleerde pakketjes komen te staan). Zie afbeelding hieronder:  ![Script Linter](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Schermafbeelding%202020-03-18%20om%2022.06.30.png)
+Om te kijken of de linter echt werkt, maak ik express wat "stijlfouten", als wat extra tabs hier en daar. En vervolgens komt automatisch alles weer netjes op z'n plek te staan. Linter werkt, check!
+
 
 #Week 4
 ## Requirements List
