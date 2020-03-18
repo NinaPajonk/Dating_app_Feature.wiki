@@ -36,7 +36,30 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 
 ![styleguide](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Styleguide.png)
 
-## Commandline
+## Commandlines
+- Git status
+
+- Git add . Of
+
+- Git add naam iets
+
+- Git status ( om te checken of het ready is )
+
+- Git commit -m “ message”
+
+- Git push
+
+- Ls (om te kijken wat in het mapje zit )
+
+- Cd ( switchen van map)
+
+- Cd ../ (om terug te gaan)
+
+- Mkdir naamMapje (om een nieuwe map te maken)
+
+- Cd naamMapje/
+
+- Touch index.html (nu staat er een index.html in het mapje)
 
 # Week 3
 ## Site map
@@ -77,6 +100,7 @@ Linting is the automated checking of your source code for programmatic and styli
 - De gebruiker wil
 - De gebruiker wil
 - De gebruiker wil
+
 ## Extensions
 
 #Week 5
