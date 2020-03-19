@@ -10,6 +10,7 @@ Wanneer ik mijn dating app open, wil ik makkelijk kunnen bladeren, zodat ik uite
 ### Liken:
 Wanneer ik personen heb geliked, wil ik deze kunnen terug vinden in een overzichtelijke lijst, zodat ik makkelijk een gesprek kan beginnen.
 
+Ik heb gekozen voor de job story: ** Liken**, dit leek mij het meest interessant om uit te werken.
 
 ## Benchmark 
 ### Happn 
@@ -33,35 +34,42 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 ![Badoo Like](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/TINDER%20LIKE.png)
 
 ## Mood board
+Ik heb voor neutrale kleuren gekozen, zodat het niet alleen roze of blauw is. Want het is de bedoeling dat de applicatie zowel voor mannen als voor vrouwen is. Ook heb ik gekozen voor illustraties die speels en onschuldig overkomen. 
 ![Moodboard](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Moodboard.png)
 ## Styleguide
 
 ![styleguide](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Styleguide.png)
 
 ## Commandlines
+In de Command Line Interface (CLI) ook wel een shell genoemd, kan je commando's geven. Wij doen dit tijdens project tech in de terminal/bash. 
+
+Veel gebruikte commands: 
 - Git status
+Dit gebruik je om de status te bekijken van je git. Of er bijvoorbeeld nog bestanden zijn die je moet toevoegen.
 
-- Git add . Of
-
-- Git add naam iets
-
-- Git status ( om te checken of het ready is )
+- Git add . Of Git add naam iets
+Om vervolgens alle bestanden toe te voegen kan je de command git add . gebruiken. Wil je specifiek 1 bestand toevoegen dan gebruik je de command git met naam van je bestand. 
 
 - Git commit -m “ message”
+Vervolgens stuur je een message bij je commit. Het is handig als je kort omschrijft welke verandering je hebt gemaakt. Je ziet namelijk alle messages terug op github. 
 
 - Git push
+Vervolgens met git push, push de bestanden naar github.
 
-- Ls (om te kijken wat in het mapje zit )
+- Ls 
+is een command om te kijken wat er in het mapje allemaal zit.
 
-- Cd ( switchen van map)
+- Cd 
+gebruik je om te switchen van map.
 
-- Cd ../ (om terug te gaan)
+- Cd ../ 
+gebruik je om een mapje terug te gaan.
 
-- Mkdir naamMapje (om een nieuwe map te maken)
+- Mkdir naamMapje 
+is een commandline om een nieuwe map te maken.
 
-- Cd naamMapje/
-
-- Touch index.html (nu staat er een index.html in het mapje)
+- Touch index.html 
+nu staat er een index.html in het mapje.
 
 # Week 3
 ## Site map
@@ -70,10 +78,11 @@ Zodra je een profiel hebt aangemaakt op Badoo, check dan het Kennismakingsspel. 
 ### Mobile Wireframe
 ![Mobile frame](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Mobile_Wireframe-1.png)
 ### Desktop Wireframe
-![Desktop](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Web%201280%20–%201.png)
-![Desktop 2](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Web%201280%20–%203.png)
+![Desktop 1](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Web%201280%20%E2%80%93%201.png)
+![Desktop 2](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Web%201280%20%E2%80%93%203.png)
 
 ## Code principles research
+
 ### HTML
 1. Nest je tags juist.
 2. Gebruik geen onnodige div's.
@@ -102,7 +111,7 @@ Om te kijken of de linter echt werkt, maak ik express wat "stijlfouten", als wat
 
 #Week 4
 ## Requirements List
-- De gebruiker wil
+- De gebruiker wil 
 - De gebruiker wil
 - De gebruiker wil
 - De gebruiker wil
