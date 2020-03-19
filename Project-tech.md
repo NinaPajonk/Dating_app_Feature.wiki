@@ -115,15 +115,19 @@ Om te kijken of de linter echt werkt, maak ik express wat "stijlfouten", als wat
 #Week 4
 Voor de user requirements list gebruik ik de MoSCoW methode: 
 ## User Requirements List
+
 **Must have**
 - De gebruiker wil overzichtelijk en snel een andere gebruikers profiel zien.
 - De gebruiker wil zien of gebruikers terug liken. 
 - De gebruiker wil ook liken op basis van alleen een foto. 
+
 **Should have**
 - De gebruiker wil een melding krijgen, wanneer iemand chat/ terug liked.
 - De gebruiker wil ook andere gebruikers na het liken, weer disliken.
+
 **Could have**
 - De gebruiker wil dat gebruikers die dichtbij in de buurt zijn, als eerste worden getoond. 
+
 **Won't have (this time)**
 - De gebruiker wil filteren op interesses, gender, afstand, leeftijd etc. 
 
@@ -136,7 +140,7 @@ Sluit automatisch tags in HTML/XML.
 3. Git lens - Git supercharged
 Geeft een duidelijk visueel beeld als je in een team werkt, wie welke code heeft geschreven. Het helpt je de code beter te begrijpen.  
 
-#Week 5
+# Week 5
 ## Github flow
 Github heeft een flow ontworpen, waardoor je ideaal kunt samenwerken aan één project. Je begint bij een github flow met het aanmaken van een ** branch**. Dit doe je bij branch:master. Zie volgende afbeelding: ![branch](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Schermafbeelding%202020-03-19%20om%2020.55.58.png) Een branch kan je zien als een soort zij tak. Wanneer je de code wilt toevoegen bij de "hoofd tak" kan je een **pull-request** aanvragen. Iedereen die aan het project werkt, kan dan de wijzigingen zien die jij hebt gemaakt. En kunnen je request vervolgens accepteren. Vervolgens ga je de pull request **mergen**. En komt hij weer in de hoofd tak te staan, de master-branch.
 
