@@ -1,3 +1,6 @@
+# Week 1
+De eerste week bestond uit een Javascript Bootcamp.
+
 # Week 2
 
 ## Job stories
@@ -112,16 +115,17 @@ Om te kijken of de linter echt werkt, maak ik express wat "stijlfouten", als wat
 #Week 4
 Voor de user requirements list gebruik ik de MoSCoW methode: 
 ## User Requirements List
-Must have
-- De gebruiker wil 
-- De gebruiker wil
-Should have
-- De gebruiker wil
-- De gebruiker wil
-Could have
-- De gebruiker wil
-Won't have (this time)
-- De gebruiker wil
+**Must have**
+- De gebruiker wil overzichtelijk en snel een andere gebruikers profiel zien.
+- De gebruiker wil zien of gebruikers terug liken. 
+- De gebruiker wil ook liken op basis van alleen een foto. 
+**Should have**
+- De gebruiker wil een melding krijgen, wanneer iemand chat/ terug liked.
+- De gebruiker wil ook andere gebruikers na het liken, weer disliken.
+**Could have**
+- De gebruiker wil dat gebruikers die dichtbij in de buurt zijn, als eerste worden getoond. 
+**Won't have (this time)**
+- De gebruiker wil filteren op interesses, gender, afstand, leeftijd etc. 
 
 ## Extensions
 Als code editor gebruikte ik nog steeds Brackets, mij werd aangeraden om Visual Studio Code te gebruiken. De meest populaire extensions hiervoor zijn:
@@ -134,12 +138,24 @@ Geeft een duidelijk visueel beeld als je in een team werkt, wie welke code heeft
 
 #Week 5
 ## Github flow
+Github heeft een flow ontworpen, waardoor je ideaal kunt samenwerken aan één project. Je begint bij een github flow met het aanmaken van een ** branch**. Dit doe je bij branch:master. Zie volgende afbeelding: ![branch](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/Schermafbeelding%202020-03-19%20om%2020.55.58.png) Een branch kan je zien als een soort zij tak. Wanneer je de code wilt toevoegen bij de "hoofd tak" kan je een **pull-request** aanvragen. Iedereen die aan het project werkt, kan dan de wijzigingen zien die jij hebt gemaakt. En kunnen je request vervolgens accepteren. Vervolgens ga je de pull request **mergen**. En komt hij weer in de hoofd tak te staan, de master-branch.
 
-branch-based
-pull-request
-Merging
-Forking
+Met **Forking**, kan je letterlijk iemand anders zijn repository clonen. En verder gaan met het project op je eigen manier. 
 
 ## Good commit message
-## Be social guide
+- Waarom een goede commit message belangrijk is:
+Een goed opgestelde git commit message is de beste manier om context over een verandering te communiceren aan jezelf en aan andere mensen die aan hetzelfde project werken.
+- De 7 regels van een goede git commit message:
+1. Scheidt het onderwerp van de body.
+2. Beperk het tot max. 50 tekens.
+3. Maak een hoofdletter voor de onderwerp regel.
+4. Beëindig de onderwerpregel niet met een punt.
+5. Gebruik de 'imperative mood' in de onderwerp regel.
+6. Wrap de body in 72 tekens.
+7. Gebruik de body om uit te leggen wat en waarom vs. hoe.
+Tip: Leer om de command line lief te hebben en omarm het.
 
+## Be social guide
+Er worden elke dag steeds meer gebruikers lid van Github, dus elke dag ook nieuwe projecten worden er toegevoegd.
+Het is dus lastig om dit allemaal bij te houden. Door gebruikers te volgen en/of repository's te bekijken, kan je dus nieuwe mensen en projecten vinden.
+Dan is er ook nog een **explore page**, hier zie je repository's die je volgers hebben aangemaakt. Dit kan je ook ontvangen als een nieuwbrief door de newsletter announcement aan te zetten op wekelijks bijvoorbeeld.
