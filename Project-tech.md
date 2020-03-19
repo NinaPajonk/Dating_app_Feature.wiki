@@ -110,19 +110,36 @@ Om te kijken of de linter echt werkt, maak ik express wat "stijlfouten", als wat
 
 
 #Week 4
-## Requirements List
+Voor de user requirements list gebruik ik de MoSCoW methode: 
+## User Requirements List
+Must have
 - De gebruiker wil 
 - De gebruiker wil
+Should have
 - De gebruiker wil
 - De gebruiker wil
+Could have
+- De gebruiker wil
+Won't have (this time)
 - De gebruiker wil
 
 ## Extensions
+Als code editor gebruikte ik nog steeds Brackets, mij werd aangeraden om Visual Studio Code te gebruiken. De meest populaire extensions hiervoor zijn:
+1. Beautify
+Beautify code voor Javascript, HTML, CSS, JSON.
+2. Auto Close Tag
+Sluit automatisch tags in HTML/XML.
+3. Git lens - Git supercharged
+Geeft een duidelijk visueel beeld als je in een team werkt, wie welke code heeft geschreven. Het helpt je de code beter te begrijpen.  
 
 #Week 5
 ## Github flow
-### branch-based
-### pull-request
-### Merging
-### Forking
-## Conflicts
+
+branch-based
+pull-request
+Merging
+Forking
+
+## Good commit message
+## Be social guide
+
