@@ -163,3 +163,30 @@ Tip: Leer om de command line lief te hebben en omarm het.
 Er worden elke dag steeds meer gebruikers lid van Github, dus elke dag ook nieuwe projecten worden er toegevoegd.
 Het is dus lastig om dit allemaal bij te houden. Door gebruikers te volgen en/of repository's te bekijken, kan je dus nieuwe mensen en projecten vinden.
 Dan is er ook nog een **explore page**, hier zie je repository's die je volgers hebben aangemaakt. Dit kan je ook ontvangen als een nieuwbrief door de newsletter announcement aan te zetten op wekelijks bijvoorbeeld.
+
+# Week 6
+code toevoegen aan team repo
+
+# Week 7
+## Code review on classmate Jelmer. 
+
+## Feedback
+Ik vind de repository erg netjes en overzichtelijk ingedeeld! 
+Er staat ook al veel genoteerd in de wiki.
+
+### Feedback specifiek op criterium 1 Project Tech
+Ja, heet team maakt gebruik van Git en Github om versie beheer van de code te doen. Ik zie verschillende branches, maar alleen nog maar van 2 personen i.p.v. 3. 
+
+### Feedback specifiek op criterium 2 Project Tech
+Er zijn gezamenlijke afspraken gemaakt over de code standaarden, want het ziet er consequent uit. Overal dubbele: “ bijvoorbeeld. Dit is ook netjes beschreven in de wiki. 
+
+### Feedback specifiek op criterium 3 Project Tech
+De readme.md van de team repo, is nog leeg. Op de individuele repo zag ik wel een duidelijke readme beschreven. Dus dit komt vast goed. 
+
+### Feedback specifiek op criterium 5 Project Tech
+Dit ziet er al aardig goed/ werkend uit. 
+
+### Feedback over andere dingen, zoals voor backend of frontend
+-	Nette comments.
+-	Alle bestanden zijn netjes en er staat geen onnodige code in comments.
+
