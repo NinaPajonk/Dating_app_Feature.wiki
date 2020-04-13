@@ -11,6 +11,16 @@ Breakdown
 - In het begin van het internet domineerde een browser genaamd Mosaic de markt. Na een paar jaar verschoof het evenwicht naar Netscape, dat vervolgens op zijn beurt grotendeels werd vervangen door Microsoft's Internet Explorer.
 ## Article 2
 ### The Document Object Model - Chapter 14
-- De gegevensstructuur die de browser gebruikt om het document weer te geven, volgt de HTML structuur. HTML- Document is een set van geneste boxen. Deze weergave wordt het **Document Object Model (DOM)** genoemd.
+- De gegevensstructuur die de browser gebruikt om het document weer te geven, volgt de HTML structuur. HTML- Document is een set van geneste boxen. Deze weergave wordt het **Document Object Model (DOM)** genoemd. Om door de DOM heen te navigeren kan je: firstChild, LastChild, PreviousSibling en NextSibling gebruiken. 
+- **Trees** : De gegevensstructuur heeft allemaal verschillende vertakkingen vandaar de naam Tree. In de DOM dient document.documentElement als de root. In de DOM bepalen de knooppunten voor de elementen (HTML-tags ), de structuur van het document. Deze knooppunten kunnen weer verdere knooppunten (child nodes) hebben, waarvan sommige bladknopen (leaf nodes) kunnen zijn, zoals stukjes tekst of opmerkingen.
+
+
+- **Finding Elements** 
+
+getElementsByTagName,
+
+getElementsById,
+
+getElementsByClassName.
 
 # Week 2
