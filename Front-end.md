@@ -112,34 +112,44 @@ De **localStorage en sessionStorage objects** worden gebruikt om informatie op t
 # Week 3
 
 ## Looping (repeat actions)
-Looping is een manier om meerdere malen iets te doen. Door een loop te doorlopen, kunt je een stuk code zo vaak uitvoeren. 
-- For
+**Looping **is een manier om meerdere malen iets te doen. Door een loop te doorlopen, kunt je een stuk code zo vaak uitvoeren. 
+- **For**
 ![Looping](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/IMG_0089.jpg)
 
-- While
+- **While**
 In het voorbeeld wordt de code in de loop uitgevoerd, zolang een variabele (i) kleiner is dan 10:
 
 while (i < 10) {
   text += "het nummer is " + i;
   i++;
 }
-- Do....while
+- **Do....while**
 De do...while loop is een variant van de while....loop. Deze loop voert het codeblok één keer uit en herhaalt de loop zolang de voorwaarde waar is.
 
-- For...in
+- **For...in**
 De JavaScript for...in loop doorloopt de properties van een object.
-- For....of
+- **For....of**
 De for....of loop doorloopt de waardes van een iterable object.
 
 ## Higher Order functions
-High order function is een functie die een functie als argument ontvangt of de functie als uitvoer retourneert.
+**High order function** is een functie die een functie als argument ontvangt of de functie als uitvoer retourneert.
 Een functie in een functie. Array.prototype.map, Array.prototype.filter en Array.prototype.reduce zijn voorbeelden  van de high order functions die in de taal zijn opgenomen.
-De callback functie die is doorgegeven aan de map() en filter() method accepteert 3 argumenten: element, index en array.
-De reduce() method voert de callback functie uit op elk lid van de calling array met als resultaat een single output waarde. De reduce method accepteert twee parameters: reducer function (callback) en een optionele initialValue.
+De callback functie die is doorgegeven aan de ** map() en filter() ** method accepteert 3 argumenten: element, index en array.
+De **reduce() method** voert de callback functie uit op elk lid van de calling array met als resultaat een single output waarde. De reduce method accepteert twee parameters: reducer function (callback) en een optionele initialValue. 
+Een **method** is een functie in een object.
 
+source: https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad
 # Week 4
+
 ## Javascript prototypes
-## Scope
+Alles in JavaScript (arrays, functies etc.) is een object. Alle objecten hebben een prototype, Object.prototype, waarvan ze eigenschappen en functies overnemen. Als je een methode of eigenschap aanroept op een object, maar niet op het object zelf, zal het deze methode of eigenschap zoeken via de prototype.
+
+## Scope (het bereik waar de variabele in zit)
+Scope in JavaScript kijkt naar de huidige context van code en bepaald vervolgens welke variabelen, functies of objecten mogelijk zijn. Als een variabele zich niet in het huidige context bevindt, kan deze niet gebruikt worden. Je hebt 2 soorten scopes: 
+**Global scope **  Wanneer een variabele is gedefined buiten alle functies en accolades {}. Dit kan je overal in je code gebruiken. bv: const name = 'nina';
+**Local scope** Variabel gedefined binnen de functies en accolades. 
+ bv: function greeting() { const name = 'nina'; } 
+Je hebt 2 soorten local scopes: Function Scope en Block scope
 ## Context
 ## Closure
 ## Hoisting
