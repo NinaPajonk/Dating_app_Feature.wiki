@@ -24,3 +24,18 @@ getElementsById,
 getElementsByClassName.
 
 # Week 2
+## Progressive Enhancement
+## Progressive disclosure
+## Article 3
+### Handling events - chapter 15
+## Article 4
+### HTTP and forms - chapter 18
+# Week 3
+## Looping (.map, .filter, .reduce)
+## Higher Order functions
+# Week 4
+## Javascript prototypes
+## Scope
+## Context
+## Closure
+## Hoisting
