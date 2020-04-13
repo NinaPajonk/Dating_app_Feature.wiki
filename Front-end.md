@@ -149,8 +149,25 @@ Scope in JavaScript kijkt naar de huidige context van code en bepaald vervolgens
 **Global scope **  Wanneer een variabele is gedefined buiten alle functies en accolades {}. Dit kan je overal in je code gebruiken. bv: const name = 'nina';
 **Local scope** Variabel gedefined binnen de functies en accolades. 
  bv: function greeting() { const name = 'nina'; } 
-Je hebt 2 soorten local scopes: Function Scope en Block scope
-## Context
+Je hebt 2 soorten local scopes: Function Scope en Block scope. 
+For loop, if, else = Block scope.
+En alles waar we function voor zetten = function scope.
+
+## Execution Context (EC)
+De **Execution Context** is de omgeving waarin de Javascript-code wordt uitgevoerd.
+- Global Execution Context: Dit is de default context waarin de code wordt uitgevoerd wanneer het bestand in de browser wordt geladen. Alle code die niet in een functie of object zit, is globaal.
+- **Functional Execution Context** is een execution context die door Javascript is gemaakt wanneer er een functie call is. Elke functie heeft dus zijn eigen Execution context. 
+
+bron: https://medium.com/@happymishra66/execution-context-in-javascript-319dd72e8e2c
+
 ## Closure
+Telkens wanneer een functie binnen een andere functie zit, maak je een sluiting. 
+Een sluiting geeft je toegang tot de scope van de buitenste functie, wanneer je in de binnenste functie zit. 
+Elke **closure** heeft drie scopes:
+
+- Local scope 
+- Outer function's scope
+- Global scope
+
 ## Hoisting
- Hoisting betekent dat Javascript je code op volgorde leest, dus zorg ervoor dat je script in de juiste volgorde is geschreven. Variabelen staan bijvoorbeeld altijd bovenaan je Javascript-code.
+ Hoisting betekent dat Javascript je code op volgorde leest, dus zorg ervoor dat je script in de juiste volgorde is geschreven. Variabelen staan bijvoorbeeld altijd bovenaan je Javascript-code. Om fouten te voorkomen, declareer altijd alle variabelen aan het begin.
