@@ -16,12 +16,7 @@
 - **Trees** : De gegevensstructuur heeft allemaal verschillende vertakkingen vandaar de naam Tree. In de DOM dient document.documentElement als de root. In de DOM bepalen de knooppunten voor de elementen (HTML-tags ), de structuur van het document. Deze knooppunten kunnen weer verdere knooppunten (child nodes) hebben, waarvan sommige bladknopen (leaf nodes) kunnen zijn, zoals stukjes tekst of opmerkingen.
 
 
-- **Finding Elements** :
-* getElementsByTagName,
-
-* getElementsById,
-
-* getElementsByClassName.
+- **Finding Elements** : getElementsByTagName, getElementsById, getElementsByClassName.
 
 # Week 2
 
@@ -50,6 +45,7 @@ Een oplossing hiervoor is om de toetsaanslag in de wachtrij te zetten. Een progr
   });
 
 </script>
+
 
 Het aanroepen van de methode **addEventListener** registreert het tweede argument dat moet worden aangeroepen wanneer de gebeurtenis die door het eerste argument wordt beschreven, plaatsvindt.
 
