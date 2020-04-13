@@ -16,13 +16,12 @@
 - **Trees** : De gegevensstructuur heeft allemaal verschillende vertakkingen vandaar de naam Tree. In de DOM dient document.documentElement als de root. In de DOM bepalen de knooppunten voor de elementen (HTML-tags ), de structuur van het document. Deze knooppunten kunnen weer verdere knooppunten (child nodes) hebben, waarvan sommige bladknopen (leaf nodes) kunnen zijn, zoals stukjes tekst of opmerkingen.
 
 
-- **Finding Elements** 
+- **Finding Elements** :
+* getElementsByTagName,
 
-getElementsByTagName,
+* getElementsById,
 
-getElementsById,
-
-getElementsByClassName.
+* getElementsByClassName.
 
 # Week 2
 
@@ -39,6 +38,7 @@ In mijn applicatie heb je het liken van andere gebruikers. Je ziet de gebruikers
 Sommige programma's werken met directe gebruikersinvoer, zoals muis- en toetsenbordacties. Dit soort input komt in real time, piece by piece. Om er achter te komen of een toets op het toetsenbord wordt ingedrukt, moet je de huidige status lezen. En om te reageren moet je dus te status van de toets continu lezen.
 
 Een oplossing hiervoor is om de toetsaanslag in de wachtrij te zetten. Een programma kan dan controleren op nieuwe gebeurtenissen en hierop reageren. Maar een nog betere oplossing is: code actief op de hoogte te stellen wanneer er een gebeurtenis plaatsvindt. 
+
 <p> Klik op dit document om de handler te activeren. </p>
 
 <script>
@@ -54,6 +54,7 @@ Een oplossing hiervoor is om de toetsaanslag in de wachtrij te zetten. Een progr
 Het aanroepen van de methode **addEventListener** registreert het tweede argument dat moet worden aangeroepen wanneer de gebeurtenis die door het eerste argument wordt beschreven, plaatsvindt.
 
 Een andere methode is ook te vinden op DOM-elementen en objecten. Eventlisteners worden alleen aangeroepen als de gebeurtenis plaatsvindt in de context van het object waarop ze zijn geregistreerd.
+
 
 <button>Click me</button>
 
@@ -89,9 +90,11 @@ Dingen op je scherm aanwijzen kan op 2 manieren: Muizen (touchpads en trackballs
 
 ## Article 4
 ### HTTP and forms - chapter 18
-**HTTP-protocol: ** Een gebruiker verzendt een verzoek dat een method (meestal GET) en een path bevat waarmee een resource wordt geïdentificeerd. De server antwoordt met een statuscode en een antwoordtekst.
+**HTTP-protocol:** Een gebruiker verzendt een verzoek dat een method (meestal GET) en een path bevat waarmee een resource wordt geïdentificeerd. De server antwoordt met een statuscode en een antwoordtekst.
 
-De interface waarmee browser JavaScript HTTP-verzoeken kan doen, wordt **fetch ** genoemd. Een verzoek indienen ziet er als volgt uit: 
+De interface waarmee browser JavaScript HTTP-verzoeken kan doen, wordt **fetch** genoemd. 
+Een verzoek indienen ziet er als volgt uit: 
+
 fetch("/18_http.html").then(r => r.text()).then(text => {
   console.log(`The page starts with ${text.slice(0, 15)}`);
 });
