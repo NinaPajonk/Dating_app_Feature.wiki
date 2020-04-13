@@ -47,6 +47,7 @@ Een oplossing hiervoor is om de toetsaanslag in de wachtrij te zetten. Een progr
 </script>
 
 
+
 Het aanroepen van de methode **addEventListener** registreert het tweede argument dat moet worden aangeroepen wanneer de gebeurtenis die door het eerste argument wordt beschreven, plaatsvindt.
 
 Een andere methode is ook te vinden op DOM-elementen en objecten. Eventlisteners worden alleen aangeroepen als de gebeurtenis plaatsvindt in de context van het object waarop ze zijn geregistreerd.
@@ -67,6 +68,7 @@ Een andere methode is ook te vinden op DOM-elementen en objecten. Eventlisteners
   });
 
 </script>
+
 
 Dit voorbeeld koppelt een handler aan het knooppunt. Klikken op de knop zorgt ervoor dat die handler wordt uitgevoerd.
 
