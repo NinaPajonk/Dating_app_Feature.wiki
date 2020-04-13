@@ -1,5 +1,5 @@
 # Week 1
-Breakdown
+
 ## Article 1
 ### JavaScript and the Browser- chapter 13 
 - Zonder web browsers, zou er geen JavaScript zijn. 
@@ -25,6 +25,7 @@ getElementsById,
 getElementsByClassName.
 
 # Week 2
+
 ## Progressive Enhancement
 Progressive enhancement houdt in dat een website werkt op alle browsers. Dit houdt in ook oudere versies van browsers. Dus ook zonder JavaScript en andere functies die een browser niet ondersteund. Belangrijkste informatie en basisfunctionaliteit dient beschikbaar te zijn in alle browsers. Wanneer de belangrijkste content duidelijk is, kan je extra functionaliteiten (toeters en bellen) toevoegen zoals CSS, JavaScript etc.
 
@@ -95,7 +96,7 @@ fetch("/18_http.html").then(r => r.text()).then(text => {
   console.log(`The page starts with ${text.slice(0, 15)}`);
 });
 
-Browsers doen **GET** -verzoeken om de bronnen op te halen die nodig zijn om een ​​webpagina weer te geven. 
+Browsers doen **GET** -verzoeken om de bronnen op te halen zodat ze de webpagina kunnen laden. 
 
 
 HTML kan verschillende soorten formuliervelden:
@@ -104,14 +105,42 @@ HTML kan verschillende soorten formuliervelden:
 - Selectievakjes
 - Meerkeuzevelden
 - Bestandskiezers
+Deze formuliervelden kunnen met JavaScript worden geïnspecteerd en gemanipuleerd. Wanneer een formulier wordt ingediend, wordt er een "submit" gebeurtenis op geactiveerd.
 
+De **localStorage en sessionStorage objects** worden gebruikt om informatie op te slaan zodat je de pagina opnieuw kan laden zonder bijvoorbeeld op nieuw in te loggen. Het eerste object bewaart de gegevens voor altijd (of totdat de gebruiker besluit om ze te wissen), en het tweede bewaart ze totdat de browser wordt gesloten.
 
 # Week 3
-## Looping (.map, .filter, .reduce)
+
+## Looping (repeat actions)
+Looping is een manier om meerdere malen iets te doen. Door een loop te doorlopen, kunt je een stuk code zo vaak uitvoeren. 
+- For
+![Looping](https://github.com/NinaPajonk/Dating_app_Feature/blob/master/Doc/Images/IMG_0089.jpg)
+
+- While
+In het voorbeeld wordt de code in de loop uitgevoerd, zolang een variabele (i) kleiner is dan 10:
+
+while (i < 10) {
+  text += "het nummer is " + i;
+  i++;
+}
+- Do....while
+De do...while loop is een variant van de while....loop. Deze loop voert het codeblok één keer uit en herhaalt de loop zolang de voorwaarde waar is.
+
+- For...in
+De JavaScript for...in loop doorloopt de properties van een object.
+- For....of
+De for....of loop doorloopt de waardes van een iterable object.
+
 ## Higher Order functions
+High order function is een functie die een functie als argument ontvangt of de functie als uitvoer retourneert.
+Een functie in een functie. Array.prototype.map, Array.prototype.filter en Array.prototype.reduce zijn voorbeelden  van de high order functions die in de taal zijn opgenomen.
+De callback functie die is doorgegeven aan de map() en filter() method accepteert 3 argumenten: element, index en array.
+De reduce() method voert de callback functie uit op elk lid van de calling array met als resultaat een single output waarde. De reduce method accepteert twee parameters: reducer function (callback) en een optionele initialValue.
+
 # Week 4
 ## Javascript prototypes
 ## Scope
 ## Context
 ## Closure
 ## Hoisting
+ Hoisting betekent dat Javascript je code op volgorde leest, dus zorg ervoor dat je script in de juiste volgorde is geschreven. Variabelen staan bijvoorbeeld altijd bovenaan je Javascript-code.
